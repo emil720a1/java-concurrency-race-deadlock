@@ -61,7 +61,7 @@ Both transfers should finish. `transferToSafely` always acquires the lower-ID ac
 ## Evidence
 
 - `evidence/counter-results.txt` - three fresh runs per counter mode.
-- `evidence/deadlock-thread-dump.txt` - captured JVM thread dump showing the two-thread monitor cycle.
+- `evidence/deadlock-thread-dump.txt` - excerpt from the captured JVM thread dump showing the two-thread monitor cycle.
 - `evidence/counter-synchronized-run-1.png` - screenshot of a successful synchronized counter run.
 - `output/pdf/PZ9_Bondarenko_Report.pdf` - practical work report.
 
